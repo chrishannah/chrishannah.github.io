@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T21:39:36.675Z",
+  "updated": "2026-12-04T01:09:27.253Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
     "stats": {
       "repos": 47,
-      "followers": 86,
+      "followers": 87,
       "stars": 165,
       "streak": 0
     },
@@ -1875,6 +1875,16 @@
       },
       {
         "d": "2026-12-02",
+        "c": 0,
+        "l": 0
+      },
+      {
+        "d": "2026-12-03",
+        "c": 0,
+        "l": 0
+      },
+      {
+        "d": "2026-12-04",
         "c": 0,
         "l": 0
       }
