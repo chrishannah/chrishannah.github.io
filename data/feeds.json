@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:56:39.381Z",
+  "updated": "2026-12-05T17:16:06.773Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 87,
       "stars": 165,
-      "streak": 0
+      "streak": 1
     },
     "languages": [
       {
@@ -36,7 +36,7 @@
       }
     ],
     "commits": [],
-    "total": 956,
+    "total": 959,
     "days": [
       {
         "d": "2025-11-30",
@@ -1890,12 +1890,28 @@
       },
       {
         "d": "2026-12-05",
-        "c": 0,
-        "l": 0
+        "c": 3,
+        "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-i814k3uaq-chris-hannahs-projects.vercel.app",
+      "ts": 1796489701683,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-1hwhrlkv5-chris-hannahs-projects.vercel.app",
+      "ts": 1796489542725,
+      "ref": "master",
+      "msg": "feat: redesign blog and add automatic music players"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1959,22 +1975,6 @@
       "ts": 1795137902505,
       "ref": "master",
       "msg": "check out text case"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-b348ly7k0-chris-hannahs-projects.vercel.app",
-      "ts": 1795122687480,
-      "ref": "master",
-      "msg": "text case"
-    },
-    {
-      "project": "miniroll",
-      "state": "READY",
-      "url": "https://miniroll-77vsay6dy-chris-hannahs-projects.vercel.app",
-      "ts": 1792930490400,
-      "ref": "master",
-      "msg": "Merge pull request #63 from chrishannah/codex/landing-page-revamp"
     }
   ]
 }
