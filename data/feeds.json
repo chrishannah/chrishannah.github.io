@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:25:27.519Z",
+  "updated": "2026-12-08T02:11:59.083Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 87,
       "stars": 165,
-      "streak": 2
+      "streak": 3
     },
     "languages": [
       {
@@ -36,7 +36,7 @@
       }
     ],
     "commits": [],
-    "total": 970,
+    "total": 971,
     "days": [
       {
         "d": "2025-12-07",
@@ -1865,12 +1865,25 @@
       },
       {
         "d": "2026-12-07",
+        "c": 1,
+        "l": 1
+      },
+      {
+        "d": "2026-12-08",
         "c": 0,
         "l": 0
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-2brkzz9bk-chris-hannahs-projects.vercel.app",
+      "ts": 1796677471975,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1942,14 +1955,6 @@
       "ts": 1795302317619,
       "ref": "master",
       "msg": "new text shot site"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-1fmn3ljkz-chris-hannahs-projects.vercel.app",
-      "ts": 1795137902505,
-      "ref": "master",
-      "msg": "check out text case"
     }
   ]
 }
