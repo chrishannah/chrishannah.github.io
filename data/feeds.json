@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:53:50.598Z",
+  "updated": "2026-12-09T17:58:37.694Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 87,
       "stars": 165,
-      "streak": 4
+      "streak": 5
     },
     "languages": [
       {
@@ -36,7 +36,7 @@
       }
     ],
     "commits": [],
-    "total": 973,
+    "total": 975,
     "days": [
       {
         "d": "2025-12-07",
@@ -1875,12 +1875,28 @@
       },
       {
         "d": "2026-12-09",
-        "c": 0,
-        "l": 0
+        "c": 2,
+        "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-apls4i3nk-chris-hannahs-projects.vercel.app",
+      "ts": 1796825871780,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-ov2qa4732-chris-hannahs-projects.vercel.app",
+      "ts": 1796825257896,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
     {
       "project": "miniroll",
       "state": "CANCELED",
@@ -1944,22 +1960,6 @@
       "ts": 1795357269372,
       "ref": "master",
       "msg": "name change"
-    },
-    {
-      "project": "dev-blog",
-      "state": "READY",
-      "url": "https://dev-blog-ksj3kk0tu-chris-hannahs-projects.vercel.app",
-      "ts": 1795357195748,
-      "ref": "master",
-      "msg": "new post"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-ih7flwczn-chris-hannahs-projects.vercel.app",
-      "ts": 1795308303661,
-      "ref": "master",
-      "msg": "app updates"
     }
   ]
 }
