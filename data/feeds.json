@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:58:37.694Z",
+  "updated": "2026-12-10T08:52:36.075Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 87,
       "stars": 165,
-      "streak": 5
+      "streak": 6
     },
     "languages": [
       {
@@ -36,7 +36,7 @@
       }
     ],
     "commits": [],
-    "total": 975,
+    "total": 985,
     "days": [
       {
         "d": "2025-12-07",
@@ -1875,12 +1875,33 @@
       },
       {
         "d": "2026-12-09",
-        "c": 2,
+        "c": 9,
+        "l": 1
+      },
+      {
+        "d": "2026-12-10",
+        "c": 3,
         "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-2tyx74h50-chris-hannahs-projects.vercel.app",
+      "ts": 1796864143581,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
+    {
+      "project": "miniroll",
+      "state": "READY",
+      "url": "https://miniroll-m77s4kkev-chris-hannahs-projects.vercel.app",
+      "ts": 1796862187078,
+      "ref": "master",
+      "msg": "Merge pull request #64 from chrishannah/codex/discover"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1944,22 +1965,6 @@
       "ts": 1795723959707,
       "ref": "master",
       "msg": "link: Whose Time Are We Saving?"
-    },
-    {
-      "project": "dev-blog",
-      "state": "READY",
-      "url": "https://dev-blog-g54hmqvkw-chris-hannahs-projects.vercel.app",
-      "ts": 1795357380726,
-      "ref": "master",
-      "msg": "name"
-    },
-    {
-      "project": "dev-blog",
-      "state": "READY",
-      "url": "https://dev-blog-avplhe0q1-chris-hannahs-projects.vercel.app",
-      "ts": 1795357269372,
-      "ref": "master",
-      "msg": "name change"
     }
   ]
 }
