@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:52:36.075Z",
+  "updated": "2026-12-11T05:55:54.300Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -36,7 +36,7 @@
       }
     ],
     "commits": [],
-    "total": 985,
+    "total": 986,
     "days": [
       {
         "d": "2025-12-07",
@@ -1880,12 +1880,25 @@
       },
       {
         "d": "2026-12-10",
-        "c": 3,
+        "c": 4,
         "l": 1
+      },
+      {
+        "d": "2026-12-11",
+        "c": 0,
+        "l": 0
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-qo4o6wl9c-chris-hannahs-projects.vercel.app",
+      "ts": 1796929625953,
+      "ref": "master",
+      "msg": "fix: adapt foldable layouts for tablet-sized displays"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1957,14 +1970,6 @@
       "ts": 1795723993124,
       "ref": "master",
       "msg": "Publish link post"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-7s0rcobz3-chris-hannahs-projects.vercel.app",
-      "ts": 1795723959707,
-      "ref": "master",
-      "msg": "link: Whose Time Are We Saving?"
     }
   ]
 }
