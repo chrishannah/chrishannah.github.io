@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:45:08.999Z",
+  "updated": "2026-12-13T08:40:44.102Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -38,6 +38,11 @@
     "commits": [
       {
         "repo": "eleven",
+        "msg": "merged PR #15",
+        "time": "2026-12-12T22:30:45Z"
+      },
+      {
+        "repo": "eleven",
         "msg": "opened PR #15",
         "time": "2026-12-12T15:40:25Z"
       },
@@ -52,43 +57,8 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 990,
+    "total": 1001,
     "days": [
-      {
-        "d": "2025-12-07",
-        "c": 8,
-        "l": 1
-      },
-      {
-        "d": "2025-12-08",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-09",
-        "c": 7,
-        "l": 1
-      },
-      {
-        "d": "2025-12-10",
-        "c": 3,
-        "l": 1
-      },
-      {
-        "d": "2025-12-11",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-12",
-        "c": 1,
-        "l": 1
-      },
-      {
-        "d": "2025-12-13",
-        "c": 2,
-        "l": 1
-      },
       {
         "d": "2025-12-14",
         "c": 4,
@@ -1906,12 +1876,33 @@
       },
       {
         "d": "2026-12-12",
-        "c": 4,
+        "c": 15,
         "l": 1
+      },
+      {
+        "d": "2026-12-13",
+        "c": 0,
+        "l": 0
       }
     ]
   },
   "deployments": [
+    {
+      "project": "miniroll",
+      "state": "READY",
+      "url": "https://miniroll-4hgxq2f0j-chris-hannahs-projects.vercel.app",
+      "ts": 1797115703314,
+      "ref": "master",
+      "msg": "Merge pull request #65 from chrishannah/codex/miniroll-redesign"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-qwx39sni3-chris-hannahs-projects.vercel.app",
+      "ts": 1797114648032,
+      "ref": "master",
+      "msg": "Merge pull request #15 from chrishannah/codex/night-shift"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1975,22 +1966,6 @@
       "ts": 1796489701683,
       "ref": "master",
       "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-1hwhrlkv5-chris-hannahs-projects.vercel.app",
-      "ts": 1796489542725,
-      "ref": "master",
-      "msg": "feat: redesign blog and add automatic music players"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-48tl6aa85-chris-hannahs-projects.vercel.app",
-      "ts": 1795723993124,
-      "ref": "master",
-      "msg": "Publish link post"
     }
   ]
 }
