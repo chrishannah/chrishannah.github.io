@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:40:44.102Z",
+  "updated": "2026-12-14T03:49:12.945Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 87,
       "stars": 165,
-      "streak": 1
+      "streak": 2
     },
     "languages": [
       {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1001,
+    "total": 990,
     "days": [
       {
         "d": "2025-12-14",
@@ -1876,17 +1876,54 @@
       },
       {
         "d": "2026-12-12",
-        "c": 15,
-        "l": 1
+        "c": 20,
+        "l": 2
       },
       {
         "d": "2026-12-13",
+        "c": 5,
+        "l": 1
+      },
+      {
+        "d": "2026-12-14",
         "c": 0,
         "l": 0
       }
     ]
   },
   "deployments": [
+    {
+      "project": "dev-blog",
+      "state": "READY",
+      "url": "https://dev-blog-kvn1z3eho-chris-hannahs-projects.vercel.app",
+      "ts": 1797189503026,
+      "ref": "master",
+      "msg": "Merge pull request #1 from chrishannah/codex/essay-room"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-nqajo4l8b-chris-hannahs-projects.vercel.app",
+      "ts": 1797187590590,
+      "ref": "master",
+      "msg": "fix: encode spaces in Text Shot post image URLs"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-ob5do666l-chris-hannahs-projects.vercel.app",
+      "ts": 1797187395659,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-1crec00i9-chris-hannahs-projects.vercel.app",
+      "ts": 1797185339596,
+      "ref": "master",
+      "msg": "feat: launch the Text Shot 2026.2 site with interactive galleries and film"
+    },
     {
       "project": "miniroll",
       "state": "READY",
@@ -1932,38 +1969,6 @@
       "state": "READY",
       "url": "https://blog-apls4i3nk-chris-hannahs-projects.vercel.app",
       "ts": 1796825871780,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-ov2qa4732-chris-hannahs-projects.vercel.app",
-      "ts": 1796825257896,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "miniroll",
-      "state": "CANCELED",
-      "url": "https://miniroll-hnqm0oxwz-chris-hannahs-projects.vercel.app",
-      "ts": 1796777455166,
-      "ref": "master",
-      "msg": "feat: Miniroll has a few different options for embeds on other sites, I want…"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-2brkzz9bk-chris-hannahs-projects.vercel.app",
-      "ts": 1796677471975,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-i814k3uaq-chris-hannahs-projects.vercel.app",
-      "ts": 1796489701683,
       "ref": "master",
       "msg": "Publish reviewed Pantry changes"
     }
