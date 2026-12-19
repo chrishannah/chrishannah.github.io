@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:51:45.563Z",
+  "updated": "2026-12-19T23:07:50.901Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 0
+      "streak": 1
     },
     "languages": [
       {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 990,
+    "total": 1007,
     "days": [
       {
         "d": "2025-12-14",
@@ -1911,12 +1911,20 @@
       },
       {
         "d": "2026-12-19",
-        "c": 0,
-        "l": 0
+        "c": 17,
+        "l": 2
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-6m873nkoz-chris-hannahs-projects.vercel.app",
+      "ts": 1797712320348,
+      "ref": "master",
+      "msg": "feat: replace the homepage studio with a coastal train scene"
+    },
     {
       "project": "dev-blog",
       "state": "READY",
@@ -1988,14 +1996,6 @@
       "ts": 1796862187078,
       "ref": "master",
       "msg": "Merge pull request #64 from chrishannah/codex/discover"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-apls4i3nk-chris-hannahs-projects.vercel.app",
-      "ts": 1796825871780,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
     }
   ]
 }
