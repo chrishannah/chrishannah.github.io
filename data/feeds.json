@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:08:28.398Z",
+  "updated": "2026-12-20T23:38:56.342Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1363,
+    "total": 1371,
     "days": [
       {
         "d": "2025-12-21",
@@ -1881,12 +1881,52 @@
       },
       {
         "d": "2026-12-20",
-        "c": 68,
+        "c": 76,
         "l": 3
       }
     ]
   },
   "deployments": [
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-o80svn2j4-chris-hannahs-projects.vercel.app",
+      "ts": 1797807208536,
+      "ref": "main",
+      "msg": "Enable Tinylytics on readhungry.app and update the website privacy disclosure"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-4c7fdeknl-chris-hannahs-projects.vercel.app",
+      "ts": 1797802189653,
+      "ref": "main",
+      "msg": "Refine responsive typography, keyboard access and shareable Hungry tour views"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-19ts0myxf-chris-hannahs-projects.vercel.app",
+      "ts": 1797799684902,
+      "ref": "main",
+      "msg": "Save Mac TestFlight invitation in private launch notes"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-iyd95415j-chris-hannahs-projects.vercel.app",
+      "ts": 1797799144156,
+      "ref": "main",
+      "msg": "Add Hungry Reader social artwork and large link previews across the site"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-i2kpjnlox-chris-hannahs-projects.vercel.app",
+      "ts": 1797798427693,
+      "ref": "7a8342a8dc613241f0846ea0412b4de2e12397e3",
+      "msg": "Add the Mac public beta section and link to Chris on X"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1926,46 +1966,6 @@
       "ts": 1797185339596,
       "ref": "master",
       "msg": "feat: launch the Text Shot 2026.2 site with interactive galleries and film"
-    },
-    {
-      "project": "miniroll",
-      "state": "READY",
-      "url": "https://miniroll-4hgxq2f0j-chris-hannahs-projects.vercel.app",
-      "ts": 1797115703314,
-      "ref": "master",
-      "msg": "Merge pull request #65 from chrishannah/codex/miniroll-redesign"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-qwx39sni3-chris-hannahs-projects.vercel.app",
-      "ts": 1797114648032,
-      "ref": "master",
-      "msg": "Merge pull request #15 from chrishannah/codex/night-shift"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-qo4o6wl9c-chris-hannahs-projects.vercel.app",
-      "ts": 1796929625953,
-      "ref": "master",
-      "msg": "fix: adapt foldable layouts for tablet-sized displays"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-2tyx74h50-chris-hannahs-projects.vercel.app",
-      "ts": 1796864143581,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "miniroll",
-      "state": "READY",
-      "url": "https://miniroll-m77s4kkev-chris-hannahs-projects.vercel.app",
-      "ts": 1796862187078,
-      "ref": "master",
-      "msg": "Merge pull request #64 from chrishannah/codex/discover"
     }
   ]
 }
