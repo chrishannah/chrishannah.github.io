@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:38:56.342Z",
+  "updated": "2026-12-21T05:49:27.667Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 2
+      "streak": 3
     },
     "languages": [
       {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1371,
+    "total": 1342,
     "days": [
       {
         "d": "2025-12-21",
@@ -1883,10 +1883,31 @@
         "d": "2026-12-20",
         "c": 76,
         "l": 3
+      },
+      {
+        "d": "2026-12-21",
+        "c": 3,
+        "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-nx9ua72yp-chris-hannahs-projects.vercel.app",
+      "ts": 1797816083042,
+      "ref": "main",
+      "msg": "Show how Hungry combines feeds, saved reading and offline narration with a playa"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-3whvl2o2w-chris-hannahs-projects.vercel.app",
+      "ts": 1797815585071,
+      "ref": "main",
+      "msg": "Show Hungry on iPhone, Duo, iPad and Mac with separate TestFlight announcements"
+    },
     {
       "project": "hungry-web",
       "state": "READY",
@@ -1950,22 +1971,6 @@
       "ts": 1797187590590,
       "ref": "master",
       "msg": "fix: encode spaces in Text Shot post image URLs"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-ob5do666l-chris-hannahs-projects.vercel.app",
-      "ts": 1797187395659,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-1crec00i9-chris-hannahs-projects.vercel.app",
-      "ts": 1797185339596,
-      "ref": "master",
-      "msg": "feat: launch the Text Shot 2026.2 site with interactive galleries and film"
     }
   ]
 }
