@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:57:26.672Z",
+  "updated": "2026-12-22T02:11:07.622Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 3
+      "streak": 4
     },
     "languages": [
       {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1342,
+    "total": 1349,
     "days": [
       {
         "d": "2025-12-21",
@@ -1886,12 +1886,57 @@
       },
       {
         "d": "2026-12-21",
-        "c": 3,
+        "c": 4,
+        "l": 1
+      },
+      {
+        "d": "2026-12-22",
+        "c": 6,
         "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-h2vyph94z-chris-hannahs-projects.vercel.app",
+      "ts": 1797900408711,
+      "ref": "master",
+      "msg": "Remove Minibrain from Projects"
+    },
+    {
+      "project": "dev-blog",
+      "state": "READY",
+      "url": "https://dev-blog-fjjq8587d-chris-hannahs-projects.vercel.app",
+      "ts": 1797900246090,
+      "ref": "master",
+      "msg": "Switch to the Tinylytics data-site tracking script"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-iz2aebw8x-chris-hannahs-projects.vercel.app",
+      "ts": 1797899265737,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-3394kib2a-chris-hannahs-projects.vercel.app",
+      "ts": 1797899215952,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-3reum2ct4-chris-hannahs-projects.vercel.app",
+      "ts": 1797878635770,
+      "ref": "main",
+      "msg": "Open the Mac TestFlight beta and keep mobile invitations separate"
+    },
     {
       "project": "hungry-web",
       "state": "READY",
@@ -1931,46 +1976,6 @@
       "ts": 1797799684902,
       "ref": "main",
       "msg": "Save Mac TestFlight invitation in private launch notes"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-iyd95415j-chris-hannahs-projects.vercel.app",
-      "ts": 1797799144156,
-      "ref": "main",
-      "msg": "Add Hungry Reader social artwork and large link previews across the site"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-i2kpjnlox-chris-hannahs-projects.vercel.app",
-      "ts": 1797798427693,
-      "ref": "7a8342a8dc613241f0846ea0412b4de2e12397e3",
-      "msg": "Add the Mac public beta section and link to Chris on X"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-6m873nkoz-chris-hannahs-projects.vercel.app",
-      "ts": 1797712320348,
-      "ref": "master",
-      "msg": "feat: replace the homepage studio with a coastal train scene"
-    },
-    {
-      "project": "dev-blog",
-      "state": "READY",
-      "url": "https://dev-blog-kvn1z3eho-chris-hannahs-projects.vercel.app",
-      "ts": 1797189503026,
-      "ref": "master",
-      "msg": "Merge pull request #1 from chrishannah/codex/essay-room"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-nqajo4l8b-chris-hannahs-projects.vercel.app",
-      "ts": 1797187590590,
-      "ref": "master",
-      "msg": "fix: encode spaces in Text Shot post image URLs"
     }
   ]
 }
