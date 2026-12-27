@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:42:59.301Z",
+  "updated": "2026-12-27T05:54:36.157Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 0
+      "streak": 1
     },
     "languages": [
       {
@@ -57,43 +57,8 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1349,
+    "total": 1353,
     "days": [
-      {
-        "d": "2025-12-21",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-22",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-23",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-24",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-25",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-26",
-        "c": 0,
-        "l": 0
-      },
-      {
-        "d": "2025-12-27",
-        "c": 10,
-        "l": 1
-      },
       {
         "d": "2025-12-28",
         "c": 15,
@@ -1913,10 +1878,31 @@
         "d": "2026-12-26",
         "c": 0,
         "l": 0
+      },
+      {
+        "d": "2026-12-27",
+        "c": 4,
+        "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "jens-olympics",
+      "state": "READY",
+      "url": "https://jens-olympics-5u5lx1i2u-chris-hannahs-projects.vercel.app",
+      "ts": 1798336060989,
+      "ref": "main",
+      "msg": "Show country food and outfit ideas and add an interactive sample leaderboard"
+    },
+    {
+      "project": "jens-olympics",
+      "state": "READY",
+      "url": "https://jens-olympics-f7d2ht6qr-chris-hannahs-projects.vercel.app",
+      "ts": 1798334971471,
+      "ref": "main",
+      "msg": "Deploy raffle as a Vercel function with private Blob storage and conditional wri"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1980,22 +1966,6 @@
       "ts": 1797807208536,
       "ref": "main",
       "msg": "Enable Tinylytics on readhungry.app and update the website privacy disclosure"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-4c7fdeknl-chris-hannahs-projects.vercel.app",
-      "ts": 1797802189653,
-      "ref": "main",
-      "msg": "Refine responsive typography, keyboard access and shareable Hungry tour views"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-19ts0myxf-chris-hannahs-projects.vercel.app",
-      "ts": 1797799684902,
-      "ref": "main",
-      "msg": "Save Mac TestFlight invitation in private launch notes"
     }
   ]
 }
