@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:49:54.907Z",
+  "updated": "2026-12-28T19:09:46.288Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1348,
+    "total": 1349,
     "days": [
       {
         "d": "2025-12-28",
@@ -1886,12 +1886,20 @@
       },
       {
         "d": "2026-12-28",
-        "c": 1,
+        "c": 2,
         "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-e42sgt00y-chris-hannahs-projects.vercel.app",
+      "ts": 1798467951397,
+      "ref": "master",
+      "msg": "Add Hungry Reader badge to Subscribe page and site footer"
+    },
     {
       "project": "miniroll",
       "state": "READY",
@@ -1963,14 +1971,6 @@
       "ts": 1797878635770,
       "ref": "main",
       "msg": "Open the Mac TestFlight beta and keep mobile invitations separate"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-nx9ua72yp-chris-hannahs-projects.vercel.app",
-      "ts": 1797816083042,
-      "ref": "main",
-      "msg": "Show how Hungry combines feeds, saved reading and offline narration with a playa"
     }
   ]
 }
