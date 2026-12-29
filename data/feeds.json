@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:01:08.654Z",
+  "updated": "2026-12-29T12:42:01.981Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1353,
+    "total": 1357,
     "days": [
       {
         "d": "2025-12-28",
@@ -1891,12 +1891,44 @@
       },
       {
         "d": "2026-12-29",
-        "c": 4,
+        "c": 8,
         "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-kkh27jaz0-chris-hannahs-projects.vercel.app",
+      "ts": 1798541042175,
+      "ref": "master",
+      "msg": "Correct the Hungry website label in the reader app post"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-9ch5w52kv-chris-hannahs-projects.vercel.app",
+      "ts": 1798535643313,
+      "ref": "main",
+      "msg": "Use one TestFlight invitation across Mac, iPhone and iPad"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-8z9dxgltu-chris-hannahs-projects.vercel.app",
+      "ts": 1798533042237,
+      "ref": "main",
+      "msg": "Clarify shared TestFlight invitation and pending mobile review"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-bxj5vhvg0-chris-hannahs-projects.vercel.app",
+      "ts": 1798532982912,
+      "ref": "main",
+      "msg": "Refresh the Hungry tour with build 14 screenshots and offline controls"
+    },
     {
       "project": "jens-olympics",
       "state": "READY",
@@ -1944,38 +1976,6 @@
       "ts": 1798425219624,
       "ref": "master",
       "msg": "Merge pull request #66 from chrishannah/codex/hungry-reader"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-4tdj30rg5-chris-hannahs-projects.vercel.app",
-      "ts": 1798379175258,
-      "ref": "main",
-      "msg": "Let bloggers create and copy Sunrise and Midnight Hungry badges"
-    },
-    {
-      "project": "jens-olympics",
-      "state": "READY",
-      "url": "https://jens-olympics-5u5lx1i2u-chris-hannahs-projects.vercel.app",
-      "ts": 1798336060989,
-      "ref": "main",
-      "msg": "Show country food and outfit ideas and add an interactive sample leaderboard"
-    },
-    {
-      "project": "jens-olympics",
-      "state": "READY",
-      "url": "https://jens-olympics-f7d2ht6qr-chris-hannahs-projects.vercel.app",
-      "ts": 1798334971471,
-      "ref": "main",
-      "msg": "Deploy raffle as a Vercel function with private Blob storage and conditional wri"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-h2vyph94z-chris-hannahs-projects.vercel.app",
-      "ts": 1797900408711,
-      "ref": "master",
-      "msg": "Remove Minibrain from Projects"
     }
   ]
 }
