@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:09:46.288Z",
+  "updated": "2026-12-29T03:01:08.654Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 2
+      "streak": 3
     },
     "languages": [
       {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1349,
+    "total": 1353,
     "days": [
       {
         "d": "2025-12-28",
@@ -1888,10 +1888,47 @@
         "d": "2026-12-28",
         "c": 2,
         "l": 1
+      },
+      {
+        "d": "2026-12-29",
+        "c": 4,
+        "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "jens-olympics",
+      "state": "READY",
+      "url": "https://jens-olympics-ccrmnglko-chris-hannahs-projects.vercel.app",
+      "ts": 1798503287442,
+      "ref": "main",
+      "msg": "Gate score and roster controls behind revocable 12-hour host sessions"
+    },
+    {
+      "project": "jens-olympics",
+      "state": "READY",
+      "url": "https://jens-olympics-aif4ijzcq-chris-hannahs-projects.vercel.app",
+      "ts": 1798503046198,
+      "ref": "main",
+      "msg": "Replace sample leaderboard with shared games and PIN-protected per-player scorin"
+    },
+    {
+      "project": "jens-olympics",
+      "state": "READY",
+      "url": "https://jens-olympics-2azn1dryu-chris-hannahs-projects.vercel.app",
+      "ts": 1798502897256,
+      "ref": "main",
+      "msg": "Clarify priority for raffles already in progress"
+    },
+    {
+      "project": "jens-olympics",
+      "state": "READY",
+      "url": "https://jens-olympics-5bhf0oog8-chris-hannahs-projects.vercel.app",
+      "ts": 1798502863414,
+      "ref": "main",
+      "msg": "Draw randomly from 12 favourites before opening the rest of the raffle"
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1939,38 +1976,6 @@
       "ts": 1797900408711,
       "ref": "master",
       "msg": "Remove Minibrain from Projects"
-    },
-    {
-      "project": "dev-blog",
-      "state": "READY",
-      "url": "https://dev-blog-fjjq8587d-chris-hannahs-projects.vercel.app",
-      "ts": 1797900246090,
-      "ref": "master",
-      "msg": "Switch to the Tinylytics data-site tracking script"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-iz2aebw8x-chris-hannahs-projects.vercel.app",
-      "ts": 1797899265737,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-3394kib2a-chris-hannahs-projects.vercel.app",
-      "ts": 1797899215952,
-      "ref": "master",
-      "msg": "Publish reviewed Pantry changes"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-3reum2ct4-chris-hannahs-projects.vercel.app",
-      "ts": 1797878635770,
-      "ref": "main",
-      "msg": "Open the Mac TestFlight beta and keep mobile invitations separate"
     }
   ]
 }
