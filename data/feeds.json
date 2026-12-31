@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:12:31.773Z",
+  "updated": "2026-12-31T06:38:22.990Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 3
+      "streak": 0
     },
     "languages": [
       {
@@ -1898,10 +1898,63 @@
         "d": "2026-12-30",
         "c": 0,
         "l": 0
+      },
+      {
+        "d": "2026-12-31",
+        "c": 0,
+        "l": 0
       }
     ]
   },
   "deployments": [
+    {
+      "project": "is-it-shorts-weather",
+      "state": "READY",
+      "url": "https://is-it-shorts-weather-n3hmfwmlm-chris-hannahs-projects.vercel.app",
+      "ts": 1798686554769,
+      "ref": "",
+      "msg": ""
+    },
+    {
+      "project": "is-it-shorts-weather",
+      "state": "READY",
+      "url": "https://is-it-shorts-weather-fmgcbzspl-chris-hannahs-projects.vercel.app",
+      "ts": 1798685047717,
+      "ref": "",
+      "msg": ""
+    },
+    {
+      "project": "is-it-shorts-weather",
+      "state": "READY",
+      "url": "https://is-it-shorts-weather-n0plv9vi6-chris-hannahs-projects.vercel.app",
+      "ts": 1798683888911,
+      "ref": "",
+      "msg": ""
+    },
+    {
+      "project": "is-it-shorts-weather",
+      "state": "READY",
+      "url": "https://is-it-shorts-weather-j2atq4tpv-chris-hannahs-projects.vercel.app",
+      "ts": 1798683797224,
+      "ref": "",
+      "msg": ""
+    },
+    {
+      "project": "is-it-shorts-weather",
+      "state": "READY",
+      "url": "https://is-it-shorts-weather-rm0gtius6-chris-hannahs-projects.vercel.app",
+      "ts": 1798682286413,
+      "ref": "",
+      "msg": ""
+    },
+    {
+      "project": "is-it-shorts-weather",
+      "state": "READY",
+      "url": "https://is-it-shorts-weather-o0b2ixoys-chris-hannahs-projects.vercel.app",
+      "ts": 1798682050434,
+      "ref": "",
+      "msg": ""
+    },
     {
       "project": "blog",
       "state": "READY",
@@ -1933,54 +1986,6 @@
       "ts": 1798532982912,
       "ref": "main",
       "msg": "Refresh the Hungry tour with build 14 screenshots and offline controls"
-    },
-    {
-      "project": "jens-olympics",
-      "state": "READY",
-      "url": "https://jens-olympics-ccrmnglko-chris-hannahs-projects.vercel.app",
-      "ts": 1798503287442,
-      "ref": "main",
-      "msg": "Gate score and roster controls behind revocable 12-hour host sessions"
-    },
-    {
-      "project": "jens-olympics",
-      "state": "READY",
-      "url": "https://jens-olympics-aif4ijzcq-chris-hannahs-projects.vercel.app",
-      "ts": 1798503046198,
-      "ref": "main",
-      "msg": "Replace sample leaderboard with shared games and PIN-protected per-player scorin"
-    },
-    {
-      "project": "jens-olympics",
-      "state": "READY",
-      "url": "https://jens-olympics-2azn1dryu-chris-hannahs-projects.vercel.app",
-      "ts": 1798502897256,
-      "ref": "main",
-      "msg": "Clarify priority for raffles already in progress"
-    },
-    {
-      "project": "jens-olympics",
-      "state": "READY",
-      "url": "https://jens-olympics-5bhf0oog8-chris-hannahs-projects.vercel.app",
-      "ts": 1798502863414,
-      "ref": "main",
-      "msg": "Draw randomly from 12 favourites before opening the rest of the raffle"
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-e42sgt00y-chris-hannahs-projects.vercel.app",
-      "ts": 1798467951397,
-      "ref": "master",
-      "msg": "Add Hungry Reader badge to Subscribe page and site footer"
-    },
-    {
-      "project": "miniroll",
-      "state": "READY",
-      "url": "https://miniroll-hoy219sbz-chris-hannahs-projects.vercel.app",
-      "ts": 1798425219624,
-      "ref": "master",
-      "msg": "Merge pull request #66 from chrishannah/codex/hungry-reader"
     }
   ]
 }
