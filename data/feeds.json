@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:53:56.672Z",
+  "updated": "2027-01-01T22:18:19.663Z",
   "feeds": {},
   "focus": "Working on a new dashboard at chrishannah.dev, and a new UK ferry visualisation site at ferry.chrishannah.dev.",
   "github": {
@@ -7,7 +7,7 @@
       "repos": 47,
       "followers": 86,
       "stars": 164,
-      "streak": 0
+      "streak": 1
     },
     "languages": [
       {
@@ -57,7 +57,7 @@
         "time": "2026-12-12T14:17:17Z"
       }
     ],
-    "total": 1357,
+    "total": 1361,
     "days": [
       {
         "d": "2025-12-28",
@@ -1906,12 +1906,44 @@
       },
       {
         "d": "2027-01-01",
-        "c": 0,
-        "l": 0
+        "c": 4,
+        "l": 1
       }
     ]
   },
   "deployments": [
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-c16sizz4t-chris-hannahs-projects.vercel.app",
+      "ts": 1798829518584,
+      "ref": "main",
+      "msg": "Show Hungry in action with a public beta invitation, Catch Up demo and voice sam"
+    },
+    {
+      "project": "hungry-web",
+      "state": "READY",
+      "url": "https://hungry-hv1dhplre-chris-hannahs-projects.vercel.app",
+      "ts": 1798828017860,
+      "ref": "main",
+      "msg": "Update the Hungry tour, support and privacy pages for build 17"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-7p4c2l49w-chris-hannahs-projects.vercel.app",
+      "ts": 1798827901407,
+      "ref": "master",
+      "msg": "spelling fixes"
+    },
+    {
+      "project": "blog",
+      "state": "READY",
+      "url": "https://blog-mu4cxrpse-chris-hannahs-projects.vercel.app",
+      "ts": 1798827374849,
+      "ref": "master",
+      "msg": "Publish reviewed Pantry changes"
+    },
     {
       "project": "is-it-shorts-weather",
       "state": "READY",
@@ -1959,38 +1991,6 @@
       "ts": 1798682050434,
       "ref": "",
       "msg": ""
-    },
-    {
-      "project": "blog",
-      "state": "READY",
-      "url": "https://blog-kkh27jaz0-chris-hannahs-projects.vercel.app",
-      "ts": 1798541042175,
-      "ref": "master",
-      "msg": "Correct the Hungry website label in the reader app post"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-9ch5w52kv-chris-hannahs-projects.vercel.app",
-      "ts": 1798535643313,
-      "ref": "main",
-      "msg": "Use one TestFlight invitation across Mac, iPhone and iPad"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-8z9dxgltu-chris-hannahs-projects.vercel.app",
-      "ts": 1798533042237,
-      "ref": "main",
-      "msg": "Clarify shared TestFlight invitation and pending mobile review"
-    },
-    {
-      "project": "hungry-web",
-      "state": "READY",
-      "url": "https://hungry-bxj5vhvg0-chris-hannahs-projects.vercel.app",
-      "ts": 1798532982912,
-      "ref": "main",
-      "msg": "Refresh the Hungry tour with build 14 screenshots and offline controls"
     }
   ]
 }
